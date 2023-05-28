@@ -1,0 +1,1 @@
+Zde je odkaz na thingspeak: https://thingspeak.com/channels/2046903
